@@ -1,1 +1,1 @@
-Welcome to the Children-of-Skynet wiki!
+Is the Culture here yet?
