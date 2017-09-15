@@ -16,6 +16,8 @@
 
 - [Intro to Deep Learning](https://www.youtube.com/watch?v=vOppzHpvTiQ&list=PL2-dafEMk2A7YdKv4XfKpfbTH5z6rEEj3)
 
+- [Keras Examples](https://github.com/fchollet/keras/tree/master/examples)
+
 ## Trigger Warning: Math
 
 - The de-facto [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)
