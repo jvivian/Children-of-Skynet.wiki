@@ -1,4 +1,4 @@
-## Introductory
+### Introductory
 
 TRIGGER WARNING- [Learn Python for Data Science](https://www.youtube.com/watch?v=T5pRlIbr6gg&list=PL2-dafEMk2A6QKz1mrk1uIGfHkC1zZ6UU)
 
@@ -6,11 +6,11 @@ TRIGGER WARNING- [Learn Python for Data Science](https://www.youtube.com/watch?v
 
 - [ELI5 Machine Learning](https://www.reddit.com/r/explainlikeimfive/comments/4v3u4l/eli5_what_is_machine_learning/)
 
-## Machine Learning (non-NN)
+### Machine Learning (non-NN)
 
 - [Machine Learning in Python with SKLearn](https://www.youtube.com/watch?v=elojMnjn4kk&list=PL5-da3qGB5ICeMbQuqbbCOQWcS6OYBr5A)
 
-## Neural Networks
+# Neural Networks
 
 - [Neural Networks](https://www.youtube.com/watch?v=h3l4qz76JhQ&list=PL2-dafEMk2A5BoX3KyKu6ti5_Pytp91sk)
 
@@ -18,7 +18,11 @@ TRIGGER WARNING- [Learn Python for Data Science](https://www.youtube.com/watch?v
 
 - [Keras Examples](https://github.com/fchollet/keras/tree/master/examples)
 
-## Trigger Warning: Math
+## Convolutional Neural Networks
+
+- [Convolutional Neural Network Tutorial](https://github.com/llSourcell/Convolutional_neural_network/blob/master/convolutional_network_tutorial.ipynb)
+
+### Trigger Warning: Math
 
 - The de-facto [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)
 
