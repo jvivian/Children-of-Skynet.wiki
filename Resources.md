@@ -6,6 +6,8 @@
 
 - [ELI5 Machine Learning](https://www.reddit.com/r/explainlikeimfive/comments/4v3u4l/eli5_what_is_machine_learning/)
 
+- [What Model do I Want?](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+
 ### Machine Learning (non-NN)
 
 - [Machine Learning in Python with SKLearn](https://www.youtube.com/watch?v=elojMnjn4kk&list=PL5-da3qGB5ICeMbQuqbbCOQWcS6OYBr5A)
